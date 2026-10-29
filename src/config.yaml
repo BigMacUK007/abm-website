@@ -18,13 +18,11 @@ metadata:
   openGraph:
     site_name: ABM Prospector
     images:
-      - url: '~/assets/images/default.png'
+      - url: '~/assets/images/abm-prospector-social.png'
         width: 1200
-        height: 628
+        height: 630
     type: website
   twitter:
-    handle: '@arthelokyo'
-    site: '@arthelokyo'
     cardType: summary_large_image
 
 i18n:
